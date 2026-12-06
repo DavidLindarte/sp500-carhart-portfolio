@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-11-06T10:17:03+00:00",
- "data_through": "2026-11-05",
+ "generated_utc": "2026-12-06T11:19:09+00:00",
+ "data_through": "2026-12-04",
  "policy": {
   "window_years": 3,
   "rebalance_days": 63,
   "initial_capital": 10000000.0,
   "walk_forward_start": "2025-09-04",
-  "n_full_periods": 4
+  "n_full_periods": 5
  },
  "quarters": [
   {
@@ -15,11 +15,11 @@
    "period_end": "2025-12-03",
    "n_stocks": 24.0,
    "window_years": 3.0,
-   "capital_start": 9999999.989999998,
-   "capital_end": 9535170.518468868,
-   "portfolio_return": -0.046482947199596,
-   "spy_return": 0.05648573687038594,
-   "alpha": -0.10296868406998194
+   "capital_start": 10000000.0,
+   "capital_end": 9535170.434710464,
+   "portfolio_return": -0.04648295652895362,
+   "spy_return": 0.0564858375592574,
+   "alpha": -0.10296879408821102
   },
   {
    "quarter": 2,
@@ -27,11 +27,11 @@
    "period_end": "2026-03-06",
    "n_stocks": 27.0,
    "window_years": 3.0,
-   "capital_start": 9535170.530000001,
-   "capital_end": 9949120.913307909,
-   "portfolio_return": 0.043413002631208064,
+   "capital_start": 9535170.45,
+   "capital_end": 9949120.948005475,
+   "portfolio_return": 0.04341301502433814,
    "spy_return": -0.013925069319535077,
-   "alpha": 0.05733807195074314
+   "alpha": 0.05733808434387322
   },
   {
    "quarter": 3,
@@ -39,11 +39,11 @@
    "period_end": "2026-06-05",
    "n_stocks": 17.0,
    "window_years": 3.0,
-   "capital_start": 9949120.92,
-   "capital_end": 11764122.244721515,
-   "portfolio_return": 0.18242831093478307,
+   "capital_start": 9949120.950000001,
+   "capital_end": 11764122.480081106,
+   "portfolio_return": 0.18242833102567757,
    "spy_return": 0.09992018036949402,
-   "alpha": 0.08250813056528905
+   "alpha": 0.08250815065618355
   },
   {
    "quarter": 4,
@@ -51,67 +51,86 @@
    "period_end": "2026-09-04",
    "n_stocks": 26.0,
    "window_years": 3.0,
-   "capital_start": 11764122.23,
-   "capital_end": 11862272.669086155,
-   "portfolio_return": 0.008343201232290598,
+   "capital_start": 11764122.500000002,
+   "capital_end": 11862272.9447452,
+   "portfolio_return": 0.008343201521847199,
    "spy_return": 0.04694491742237794,
-   "alpha": -0.03860171619008734
+   "alpha": -0.03860171590053074
   },
   {
    "quarter": 5,
    "as_of_date": "2026-09-04",
-   "period_end": "2026-11-05",
+   "period_end": "2026-12-04",
+   "n_stocks": 21.0,
+   "window_years": 3.0,
+   "capital_start": 11862272.93,
+   "capital_end": 10822521.3883143,
+   "portfolio_return": -0.08765196584342128,
+   "spy_return": -0.05232739751449367,
+   "alpha": -0.03532456832892761
+  },
+  {
+   "quarter": 6,
+   "as_of_date": "2026-12-04",
+   "period_end": "2026-12-04",
    "n_stocks": null,
    "window_years": null,
-   "capital_start": 11862272.669086155,
-   "capital_end": 10255594.746999757,
-   "portfolio_return": -0.13544435934890475,
-   "spy_return": -0.04592352307870262,
-   "alpha": -0.08952083627020213
+   "capital_start": 10822521.3883143,
+   "capital_end": 10822521.387044797,
+   "portfolio_return": -1.1730194593440046e-10,
+   "spy_return": 0.0,
+   "alpha": -1.1730194593440046e-10
   }
  ],
  "cumulative": [
   {
    "quarter": 1,
    "period_end": "2025-12-03",
-   "portfolio_value": 9535170.518468868,
-   "spy_value": 10564857.368703859,
-   "cumulative_alpha": -0.09746339342783927
+   "portfolio_value": 9535170.434710464,
+   "spy_value": 10564858.375592574,
+   "cumulative_alpha": -0.09746348737252775
   },
   {
    "quarter": 2,
    "period_end": "2026-03-06",
-   "portfolio_value": 9949120.913307909,
-   "spy_value": 10417740.997493656,
-   "cumulative_alpha": -0.04498288873744216
+   "portfolio_value": 9949120.948005475,
+   "spy_value": 10417741.990361378,
+   "cumulative_alpha": -0.044982976425167465
   },
   {
    "quarter": 3,
    "period_end": "2026-06-05",
-   "portfolio_value": 11764122.244721515,
-   "spy_value": 11458683.557005895,
-   "cumulative_alpha": 0.02665565256218927
+   "portfolio_value": 11764122.480081106,
+   "spy_value": 11458684.649081139,
+   "cumulative_alpha": 0.026655575256140818
   },
   {
    "quarter": 4,
    "period_end": "2026-09-04",
-   "portfolio_value": 11862272.669086155,
-   "spy_value": 11996610.510358697,
-   "cumulative_alpha": -0.01119798306001063
+   "portfolio_value": 11862272.9447452,
+   "spy_value": 11996611.653701322,
+   "cumulative_alpha": -0.011198054320169182
   },
   {
    "quarter": 5,
-   "period_end": "2026-11-05",
-   "portfolio_value": 10255594.746999757,
-   "spy_value": 11445683.890720032,
-   "cumulative_alpha": -0.10397711094268292
+   "period_end": "2026-12-04",
+   "portfolio_value": 10822521.3883143,
+   "spy_value": 11368860.186871085,
+   "cumulative_alpha": -0.048055723227883984
+  },
+  {
+   "quarter": 6,
+   "period_end": "2026-12-04",
+   "portfolio_value": 10822521.387044797,
+   "spy_value": 11368860.186871085,
+   "cumulative_alpha": -0.048055723339548884
   }
  ],
  "totals": {
-  "portfolio_return": 0.02555947469997566,
-  "spy_return": 0.1445683890720033,
-  "full_periods_portfolio_return": 0.18622726690861535,
-  "full_periods_spy_return": 0.19966105103586962
+  "portfolio_return": 0.08225213870447967,
+  "spy_return": 0.1368860186871086,
+  "full_periods_portfolio_return": 0.0822521388314299,
+  "full_periods_spy_return": 0.1368860186871086
  },
  "var": {
   "confidence": 0.95,
@@ -121,7 +140,7 @@
     "as_of_date": "2025-09-04",
     "period_end": "2025-12-03",
     "window_years": 3,
-    "var_95_pct": 0.018775560624984106,
+    "var_95_pct": 0.01877557343545174,
     "days_held": 63,
     "breaches": 3,
     "breach_rate": 0.047619047619047616
@@ -131,7 +150,7 @@
     "as_of_date": "2025-12-03",
     "period_end": "2026-03-06",
     "window_years": 3,
-    "var_95_pct": 0.02432332475355513,
+    "var_95_pct": 0.02432333730098158,
     "days_held": 63,
     "breaches": 3,
     "breach_rate": 0.047619047619047616
@@ -141,7 +160,7 @@
     "as_of_date": "2026-03-06",
     "period_end": "2026-06-05",
     "window_years": 3,
-    "var_95_pct": 0.013567834536779491,
+    "var_95_pct": 0.013567863513724807,
     "days_held": 63,
     "breaches": 5,
     "breach_rate": 0.07936507936507936
@@ -151,176 +170,156 @@
     "as_of_date": "2026-06-05",
     "period_end": "2026-09-04",
     "window_years": 3,
-    "var_95_pct": 0.020501175120034146,
+    "var_95_pct": 0.02050116186262633,
     "days_held": 63,
     "breaches": 3,
     "breach_rate": 0.047619047619047616
+   },
+   {
+    "quarter": 5,
+    "as_of_date": "2026-09-04",
+    "period_end": "2026-12-04",
+    "window_years": 3,
+    "var_95_pct": 0.019828068535242806,
+    "days_held": 63,
+    "breaches": 9,
+    "breach_rate": 0.14285714285714285
    }
   ],
-  "breaches": 14,
-  "days": 252,
-  "kupiec_lr": 0.15829757907762598,
-  "kupiec_p": 0.6907287550167569
+  "breaches": 23,
+  "days": 315,
+  "kupiec_lr": 3.0951605030817007,
+  "kupiec_p": 0.07852540806364583
  },
  "recommendation": {
-  "as_of": "2026-06-05",
+  "as_of": "2026-09-04",
   "window_years": 3,
   "holdings": [
    {
+    "ticker": "TPR",
+    "sector": "Consumer Discretionary",
+    "weight": 0.10602865551271949,
+    "expected_return_next_rebalance": 0.12284462413193564
+   },
+   {
     "ticker": "LITE",
     "sector": "Information Technology",
-    "weight": 0.07415579508521475,
-    "expected_return_next_rebalance": 0.26621563294830364
+    "weight": 0.07970355968154194,
+    "expected_return_next_rebalance": 0.2652063707073724
+   },
+   {
+    "ticker": "DGX",
+    "sector": "Health Care",
+    "weight": 0.07487305535678314,
+    "expected_return_next_rebalance": 0.0586622570931159
    },
    {
     "ticker": "HWM",
     "sector": "Industrials",
-    "weight": 0.06206843915493712,
-    "expected_return_next_rebalance": 0.15626353810077287
+    "weight": 0.07374168343160636,
+    "expected_return_next_rebalance": 0.15173127251509655
    },
    {
-    "ticker": "COHR",
+    "ticker": "STX",
     "sector": "Information Technology",
-    "weight": 0.0552204275565278,
-    "expected_return_next_rebalance": 0.21210234989139787
+    "weight": 0.06957812872296092,
+    "expected_return_next_rebalance": 0.2381081895078847
    },
    {
-    "ticker": "DELL",
-    "sector": "Information Technology",
-    "weight": 0.05391635356798182,
-    "expected_return_next_rebalance": 0.2034468284481039
+    "ticker": "EVRG",
+    "sector": "Utilities",
+    "weight": 0.06909828913049726,
+    "expected_return_next_rebalance": 0.04781600332038449
    },
    {
     "ticker": "GE",
     "sector": "Industrials",
-    "weight": 0.049603028534158725,
-    "expected_return_next_rebalance": 0.12323330116082176
+    "weight": 0.05739116384408946,
+    "expected_return_next_rebalance": 0.11825974012007445
+   },
+   {
+    "ticker": "DELL",
+    "sector": "Information Technology",
+    "weight": 0.04789926228521244,
+    "expected_return_next_rebalance": 0.19096970993764328
    },
    {
     "ticker": "BNY",
     "sector": "Financials",
-    "weight": 0.04646338045197244,
-    "expected_return_next_rebalance": 0.1137559061094291
-   },
-   {
-    "ticker": "TPR",
-    "sector": "Consumer Discretionary",
-    "weight": 0.04595368979588703,
-    "expected_return_next_rebalance": 0.11467140360612538
-   },
-   {
-    "ticker": "CASY",
-    "sector": "Consumer Staples",
-    "weight": 0.04444159953135589,
-    "expected_return_next_rebalance": 0.10761899133932618
-   },
-   {
-    "ticker": "RL",
-    "sector": "Consumer Discretionary",
-    "weight": 0.043369998542133116,
-    "expected_return_next_rebalance": 0.10791335785917933
-   },
-   {
-    "ticker": "C",
-    "sector": "Financials",
-    "weight": 0.04090752059679196,
-    "expected_return_next_rebalance": 0.10106811498716528
-   },
-   {
-    "ticker": "GOOGL",
-    "sector": "Communication Services",
-    "weight": 0.03876129033034097,
-    "expected_return_next_rebalance": 0.09469415559497274
-   },
-   {
-    "ticker": "GOOG",
-    "sector": "Communication Services",
-    "weight": 0.03831489972870677,
-    "expected_return_next_rebalance": 0.09354922389023512
-   },
-   {
-    "ticker": "MS",
-    "sector": "Financials",
-    "weight": 0.03628742742102949,
-    "expected_return_next_rebalance": 0.08946345976899339
-   },
-   {
-    "ticker": "TT",
-    "sector": "Industrials",
-    "weight": 0.035830841520173365,
-    "expected_return_next_rebalance": 0.08757966793282113
+    "weight": 0.0434763916619511,
+    "expected_return_next_rebalance": 0.12123612015854257
    },
    {
     "ticker": "WAB",
     "sector": "Industrials",
-    "weight": 0.03580025495498065,
-    "expected_return_next_rebalance": 0.08738974966181035
+    "weight": 0.04028591967223757,
+    "expected_return_next_rebalance": 0.08401757513377284
    },
    {
-    "ticker": "NTRS",
+    "ticker": "JCI",
+    "sector": "Industrials",
+    "weight": 0.03972769910790005,
+    "expected_return_next_rebalance": 0.08345775720254078
+   },
+   {
+    "ticker": "C",
     "sector": "Financials",
-    "weight": 0.03323171342182087,
-    "expected_return_next_rebalance": 0.08090745039343017
+    "weight": 0.0394501023965653,
+    "expected_return_next_rebalance": 0.11440757059603834
+   },
+   {
+    "ticker": "RTX",
+    "sector": "Industrials",
+    "weight": 0.03885353394416653,
+    "expected_return_next_rebalance": 0.07990662522240588
+   },
+   {
+    "ticker": "CIEN",
+    "sector": "Information Technology",
+    "weight": 0.03856234553437646,
+    "expected_return_next_rebalance": 0.17246261148413766
+   },
+   {
+    "ticker": "GS",
+    "sector": "Financials",
+    "weight": 0.03639176993891107,
+    "expected_return_next_rebalance": 0.10862308309518154
    },
    {
     "ticker": "STT",
     "sector": "Financials",
-    "weight": 0.0325266767679341,
-    "expected_return_next_rebalance": 0.07916149641505288
+    "weight": 0.031396401285218256,
+    "expected_return_next_rebalance": 0.09773703587148508
    },
    {
-    "ticker": "AVGO",
-    "sector": "Information Technology",
-    "weight": 0.03212004530914545,
-    "expected_return_next_rebalance": 0.1441990173423815
+    "ticker": "MS",
+    "sector": "Financials",
+    "weight": 0.02724122709695687,
+    "expected_return_next_rebalance": 0.09039235708149063
    },
    {
-    "ticker": "HLT",
-    "sector": "Consumer Discretionary",
-    "weight": 0.031854215493351615,
-    "expected_return_next_rebalance": 0.07695271202301845
+    "ticker": "NTRS",
+    "sector": "Financials",
+    "weight": 0.025480112689862253,
+    "expected_return_next_rebalance": 0.0861414172527275
    },
    {
     "ticker": "JPM",
     "sector": "Financials",
-    "weight": 0.03148672762995768,
-    "expected_return_next_rebalance": 0.07617084029080612
+    "weight": 0.024785949482162287,
+    "expected_return_next_rebalance": 0.08455806167882063
    },
    {
-    "ticker": "ROST",
-    "sector": "Consumer Discretionary",
-    "weight": 0.030161301580222878,
-    "expected_return_next_rebalance": 0.07211549777749382
-   },
-   {
-    "ticker": "TJX",
-    "sector": "Consumer Discretionary",
-    "weight": 0.0275737228752311,
-    "expected_return_next_rebalance": 0.0649031802198099
-   },
-   {
-    "ticker": "NI",
-    "sector": "Utilities",
-    "weight": 0.023998493585298326,
-    "expected_return_next_rebalance": 0.05590191344868889
-   },
-   {
-    "ticker": "JBL",
-    "sector": "Information Technology",
-    "weight": 0.023247372645343017,
-    "expected_return_next_rebalance": 0.12015633583106977
-   },
-   {
-    "ticker": "CB",
+    "ticker": "TRV",
     "sector": "Financials",
-    "weight": 0.021364778083715726,
-    "expected_return_next_rebalance": 0.048753988211084565
+    "weight": 0.021778045448372838,
+    "expected_return_next_rebalance": 0.07711242891638626
    },
    {
-    "ticker": "FFIV",
+    "ticker": "APH",
     "sector": "Information Technology",
-    "weight": 0.011340005835787165,
-    "expected_return_next_rebalance": 0.0871050536154434
+    "weight": 0.01425670377590825,
+    "expected_return_next_rebalance": 0.11954725456472848
    }
   ]
  }
